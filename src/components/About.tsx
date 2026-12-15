@@ -22,11 +22,11 @@ const About = () => {
     <div id="about">
       <div className="about-section">
         <div className="about-text">
-          <h1 className="title">Software developer</h1>
+          <h1 className="title">IT Professional</h1>
+          <h2>Software Development | Business & Systems Analysis</h2>
           <p>
-            Results-driven software developer with experience in designing,
-            developing, and deploying high-quality applications that address
-            complex business and user needs.
+            IT professional with experience across software development, technical and functional analysis, enterprise applications, system integration, and business process automation.
+My professional journey includes 2.8 years as a Software Developer and 2 years as a Functional Analyst, giving me a well-rounded understanding of both technical development and business operations.
           </p>
           <div className="certs-container">
             <div
